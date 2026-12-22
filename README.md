@@ -62,6 +62,7 @@ Java solutions to LeetCode problems with optimized approaches, explanations, and
 | [0003-longest-substring-without-repeating-characters](https://github.com/yash-bhardwaj08/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/yash-bhardwaj08/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/yash-bhardwaj08/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0142-linked-list-cycle-ii](https://github.com/yash-bhardwaj08/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/yash-bhardwaj08/DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/yash-bhardwaj08/DSA/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/yash-bhardwaj08/DSA/tree/master/0217-contains-duplicate) |
@@ -87,6 +88,7 @@ Java solutions to LeetCode problems with optimized approaches, explanations, and
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/yash-bhardwaj08/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/yash-bhardwaj08/DSA/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/yash-bhardwaj08/DSA/tree/master/0125-valid-palindrome) |
+| [0142-linked-list-cycle-ii](https://github.com/yash-bhardwaj08/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/yash-bhardwaj08/DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/yash-bhardwaj08/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/yash-bhardwaj08/DSA/tree/master/0567-permutation-in-string) |
@@ -246,6 +248,7 @@ Java solutions to LeetCode problems with optimized approaches, explanations, and
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/yash-bhardwaj08/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/yash-bhardwaj08/DSA/tree/master/0202-happy-number) |
 ## Range Minimum/Maximum Query
 |  |
@@ -256,6 +259,7 @@ Java solutions to LeetCode problems with optimized approaches, explanations, and
 | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/yash-bhardwaj08/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/yash-bhardwaj08/DSA/tree/master/0086-partition-list) |
+| [0142-linked-list-cycle-ii](https://github.com/yash-bhardwaj08/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/yash-bhardwaj08/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [1171-remove-zero-sum-consecutive-nodes-from-linked-list](https://github.com/yash-bhardwaj08/DSA/tree/master/1171-remove-zero-sum-consecutive-nodes-from-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/yash-bhardwaj08/DSA/tree/master/2487-remove-nodes-from-linked-list) |
